@@ -69,7 +69,7 @@ function render() {
   elements.image.classList.toggle('is-empty', !hasImage);
   elements.plantName.textContent = card.name;
   elements.frontNote.textContent = hasImage ? 'Tap to reveal the plant name.' : card.note;
-  elements.backNote.textContent = card.note ?? "Marco's flower garden";
+  elements.backNote.textContent = card.note ?? 'Flower garden';
   elements.card.classList.toggle('is-flipped', state.flipped);
   elements.card.setAttribute(
     'aria-label',

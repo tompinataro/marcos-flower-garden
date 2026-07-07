@@ -1,4 +1,4 @@
-# Marco's Flower Garden
+# Flower Garden
 
 A standalone static Progressive Web App for plant photo flashcards.
 
@@ -28,7 +28,7 @@ http://localhost:5175
 {
   image: './assets/plants/example.jpg',
   name: 'Hydrangea',
-  note: 'Seen in Marco's flower garden.'
+  note: 'Seen in the flower garden.'
 }
 ```
 

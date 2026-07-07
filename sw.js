@@ -1,4 +1,4 @@
-const CACHE_NAME = 'marcos-flower-garden-v1';
+const CACHE_NAME = 'flowers-v1';
 const ASSETS = [
   './',
   './index.html',

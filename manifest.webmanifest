@@ -1,7 +1,7 @@
 {
-  "name": "Marco's Flower Garden",
-  "short_name": "Marco Garden",
-  "description": "Plant photo flashcards from Marco's flower garden.",
+  "name": "Flower Garden",
+  "short_name": "Flowers",
+  "description": "Plant photo flashcards from the flower garden.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
